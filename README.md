@@ -11,5 +11,5 @@ A web-based Student Information System built using Laravel and MySQL.
 - Faker Seeder
 
 ## Author
-Angelica Tausa
+Bravo Ebenezer
 BSIT Student
